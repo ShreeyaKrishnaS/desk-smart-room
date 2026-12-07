@@ -1,0 +1,9 @@
+This file containes Environmental variables and passwords 
+.env
+.*env
+./env
+
+passwords should not be uploaded to git 
+.password 
+.*passwords\
+./password
